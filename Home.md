@@ -1,8 +1,7 @@
 ```javascript
 {
   "Questions": {
-    "Q1": "What are all the values that are considered falsey in JavaScript?",
-    "Q2": "How do we declare a constant 'favFood' using ES6+ syntax?"
+    "Q1": "What are all the values that are considered falsey in JavaScript?"
     }
   "Answers": {
     "A1": {
@@ -19,21 +18,6 @@
        "body": "zeros, ones, empty strings, undefined, null, and NaN",
        "q_id": "Q1",
        "answer_type": false
-      },
-    "A4": {
-       "body": "var favFood = 'pizza';",
-       "q_id": "Q2",
-       "answer_type": false
-      },
-    "A5": {
-       "body": "let favFood = 'pizza';",
-       "q_id": "Q2",
-       "answer_type": false
-      },
-    "A6": {
-       "body": "const favFood = 'pizza';",
-       "q_id": "Q2",
-       "answer_type": true
       }
     },
   "Tags": {
@@ -66,18 +50,6 @@
     "A3": {
       "T1": "JavaScript",
       "T5": "Data Types"
-      },
-    "A4": {
-      "T1": "JavaScript",
-      "T5": "Variables"
-      },
-    "A5": {
-      "T1": "JavaScript",
-      "T5": "Variables"
-      },
-    "A6": {
-      "T1": "JavaScript",
-      "T5": "Variables"
       }
     }
   }
