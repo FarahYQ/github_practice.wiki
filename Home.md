@@ -11,7 +11,7 @@
        "answer_type": false
       },
     "A2": {
-       "body": "zeros, ones, empty strings, undefined, null, and NaN",
+       "body": "zeros, empty strings, undefined, null, and NaN",
        "q_id": "Q1",
        "answer_type": true
       },
