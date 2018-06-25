@@ -1,7 +1,7 @@
 ```javascript
 {
   "Questions": {
-    "Q1": "What values are considered falsey in JavaScript?",
+    "Q1": "What are all the values that are considered falsey in JavaScript?",
     "Q2": "How do we declare a constant 'favFood' using ES6+ syntax?"
     }
   "Answers": {
